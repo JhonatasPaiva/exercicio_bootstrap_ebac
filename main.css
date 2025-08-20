@@ -1,0 +1,12 @@
+label.error {
+    color:red;
+    display: block;
+}
+
+.text-custom {
+    color:#0c606d;
+}
+
+.bg-custom {
+    background-color:#1f9fb3;
+}
